@@ -22,6 +22,7 @@ h3 {
 h1 {
     font-size: 38px;
     margin-bottom: 10px;
+    font-family: 'coolvetica';
 }
 
 h2 {
@@ -52,6 +53,14 @@ a {
     color: #252525;
 }
 
+.cabecalho h1:hover {
+    color: #E1EDFF;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 15px;
+    transition: color 1s linear;
+}
+
 .etiqueta {
     margin-bottom: 5px;
 
@@ -62,8 +71,23 @@ a {
     letter-spacing: 2px;
 }
 
+.etiqueta:hover {
+    color: #E1EDFF;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 1s linear;
+}
+
 .subtitulo {
     max-width: 700px;
+}
+
+.subtitulo:hover {
+    color: #E1EDFF;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    transition: color 1s linear;
 }
 
 .menu-lista {
@@ -78,6 +102,19 @@ a {
 
     margin-right: 8px;
     margin-bottom: 8px;
+}
+
+.menu-lista a {
+    color: black;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 5px;
+    transition: color .3s linear;
+}
+
+.menu-lista A:hover {
+    color: white;
 }
 
 .menu-link {
@@ -109,6 +146,7 @@ a {
 
     border-left: 5px solid #384393;
     border-radius: 5px;
+    font-family: 'coolvetica';
 }
 
 .grade-cards {
@@ -122,6 +160,14 @@ a {
     border: 1px solid #252525;
     border-radius: 10px;
     box-shadow: 0 10px 30px rgba(20, 45, 70, 0.08);
+}
+
+.card:hover {
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+    background-color: #717CB7;
 }
 
 .lista-tecnologias {
@@ -140,6 +186,15 @@ a {
     border-radius: 999px;
 }
 
+.lista-tecnologias li:hover {
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+    background-color: #717CB7;
+    border-color: #252525;
+}
+
 .rodape {
     margin-top: 40px;
     padding: 25px;
@@ -153,4 +208,9 @@ a {
 
 .rodape a {
     text-decoration: none;
+}
+
+@font-face {
+    font-family: 'coolvetica';
+    src: url(../fontes/coolvetica/Coolvetica\ Rg.otf) format('opentype');
 }

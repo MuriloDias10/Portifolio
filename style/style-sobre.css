@@ -22,11 +22,11 @@
 }
 
 .tabela-conhecimentos thead {
-    background-color: #717CB7;
+    background-color: #A9B4DB;
 }
 
 .tabela-conhecimentos tfoot {
-    background-color: #ecf3ff;
+    background-color: #d7e5fe;
 }
 
 .secao {
@@ -37,4 +37,12 @@
 
     border: 1px solid #252525;
     border-radius: 8px;
+}
+
+.secao:hover {
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+    background-color: #717CB7;
 }
