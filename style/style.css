@@ -131,12 +131,13 @@ a {
     text-decoration: none;
 }
 
-.code, pre {
+.code,
+pre {
     font-family: Consolas, "Courier New", monospace;
 }
 
 .secao {
-    padding: 72px;
+    padding: 50px;
     margin-bottom: 1px;
 }
 
